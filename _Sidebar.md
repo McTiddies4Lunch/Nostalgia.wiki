@@ -8,7 +8,7 @@ Installation Guide
 * [1.) Before We Begin](https://github.com/McTiddies4Lunch/Nostalgia/wiki/Before-We-Begin)
 * [2.) Wabbajack Setup](https://github.com/McTiddies4Lunch/Nostalgia/wiki/Wabbajack-Setup)
 * [3.) Wabbajack Installation](https://github.com/McTiddies4Lunch/Nostalgia/wiki/Wabbajack-Installation)
-* [4.) Final Steps](https://github.com/McTiddies4Lunch/LostRunes/wiki/Post-Wabbajack-Installation-&-MO2-Setup)
+* [4.) Final Steps](https://github.com/McTiddies4Lunch/Nostalgia/wiki/Post-Wabbajack-Installation-&-MO2-Setup)
 
 ***
 Gameplay Guides
