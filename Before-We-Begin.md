@@ -9,7 +9,7 @@
 
 **Pre-Installation Checklist**
 
-* 80GB of free space
+* 65GB of free space
 
 * A Nexus Account
 
