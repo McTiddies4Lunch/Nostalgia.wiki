@@ -7,7 +7,7 @@
 
 A Dlc-sized Quest Mod with more than 2000 pro-voiced lines. Delve into a centuries-old library inhabited by sentient machines, and solve Hypatia's mysteries. Five different endings, unique O.S.T.
 
-1. Features
+Features:
 
 A Dlc-sized Quest Mod with :
 
