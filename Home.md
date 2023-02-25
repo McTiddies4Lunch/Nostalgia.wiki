@@ -1,10 +1,10 @@
 
-**Welcome to the Lost Runes wiki!**
+**Welcome to the Nostalgia wiki!**
 
 ![](https://i.gyazo.com/c49d9f84f998d32b568d891f4f1536e7.jpg)
 
 _**Important Links**_
-* [Discord Link](https://discord.gg/Mu3RQbzxyz)
+* [Discord Link](https://discord.gg/eKHVRutJ9H)
 * [Patreon Link](https://patreon.com/user?u=65852394&utm_medium=clipboard_copy&utm_source=copyLink&utm_campaign=creatorshare_creator&utm_content=join_link)
 
 **Modpack Summary**
