@@ -1,6 +1,7 @@
 
 [HOME](https://github.com/McTiddies4Lunch/Nostalgia/wiki)
 * [FAQ](https://github.com/McTiddies4Lunch/Nostalgia/wiki/FAQ)
+* [(OPTIONAL) NVR Install](https://github.com/McTiddies4Lunch/Nostalgia/wiki/FAQ)
 
 ***
 Installation Guide
