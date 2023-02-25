@@ -11,4 +11,4 @@ Go to the Cogwheel at the top right of the program
 
 Login to your Nexus through there.
 
-_**[Next Step](https://github.com/McTiddies4Lunch/Nostalgia/wiki/Wabbajack-Setup)**_
+_**[Next Step](https://github.com/McTiddies4Lunch/Nostalgia/wiki/Wabbajack-Installation)**_
