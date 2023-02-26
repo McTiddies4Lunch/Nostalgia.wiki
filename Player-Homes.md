@@ -130,16 +130,6 @@ Between the Whittaker farmstead and Hunter's farm. Just outside the Quarry Junct
 
 
 
-**[Afterschool Special](https://www.nexusmods.com/newvegas/mods/43757)**
-
-This mod begins with the Goodsprings School in its original vanilla state where the player must find a note scribbled by a dying man during his last moments alive. Find this note among the rubble to begin the quest to clean and refurbish the school. You'll have to find parts and complete repairs to the electrical system, treasure hunt for all the lockers and storage containers used in the CIMS System, and work with two new characters named Paul Edgecomb and Dean Stanton to convert the old school into your new home. Once the electricity is up and running, you'll have the option of purchasing several upgrades including a Workbench, Reloading Bench, Crafting Oven, Healing Station and Laboratory. There is also a small outdoor garden complete with its own irrigation system, available for purchase as well. Dean, a friendly ghoul can repair your gear and his boss Paul will open his store for business about half way through the quest. All in all the quest can take 1 to 2 hours to complete.
-
-
-
-***
-
-
-
 **[Mobile Truck Base](https://www.nexusmods.com/newvegas/mods/50978)**
 
 This adds a purchase able truck to Gibson Scrapyard that serves as a mobile player
