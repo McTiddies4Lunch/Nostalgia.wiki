@@ -11,4 +11,4 @@ For installation location, make a folder on the surface of your primary drive ca
 
 Press the play button to start the installation
 
-_**[Next Step](https://github.com/McTiddies4Lunch/LostRunes/wiki/Post-Wabbajack-Installation-&-MO2-Setup)**_
+_**[Next Step](https://github.com/McTiddies4Lunch/Nostalgia/wiki/Post-Wabbajack-Installation-&-MO2-Setup)**_
