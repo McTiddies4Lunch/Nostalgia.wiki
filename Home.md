@@ -1,7 +1,7 @@
 
 **Welcome to the Nostalgia wiki!**
 
-![](https://i.gyazo.com/c49d9f84f998d32b568d891f4f1536e7.jpg)
+![](https://i.gyazo.com/e24ca80f4f0563d58bcd9cea03f2ec7d.jpg)
 
 _**Important Links**_
 * [Discord Link](https://discord.gg/Mu3RQbzxyz)
