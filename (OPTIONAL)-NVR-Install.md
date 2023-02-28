@@ -12,7 +12,7 @@
 
 ![](https://i.gyazo.com/a13c71451a416b9da8be90cec26d4ccd.png)
 
-3.) Go to this link in the [#preset-share channel of the TES Reloaded discord](https://discord.com/channels/344843935123898369/1030630380455350272/1076152796514107493) and download the A Raven of Many Hats preset.
+3.) Go to this link in the [#preset-share channel of the TES Reloaded discord](https://discord.com/channels/344843935123898369/1030630380455350272/1077380480283983973) and download the A Raven of Many Hats preset.
 
 ![](https://user-images.githubusercontent.com/112358568/221452574-b30ff826-22f6-4ffa-8ec7-680d8da4e448.png)
 
