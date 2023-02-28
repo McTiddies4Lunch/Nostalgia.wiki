@@ -18,7 +18,7 @@
 
 4.) Take this file (NewVegasRoladed.dll.config) and in your NVR mod, overwrite the same file. This should be located in NVR>NVSE>Plugins
 
-![](https://user-images.githubusercontent.com/112358568/221451913-2b243055-9e88-432a-a5ac-8b2bb8d5bfe8.png)
+![](https://i.gyazo.com/8113af369d915347ee4f359c2bc94e3f.png)
 
 5.) Enable the mod in MO2 & Launch the game. Should work from here!
 
