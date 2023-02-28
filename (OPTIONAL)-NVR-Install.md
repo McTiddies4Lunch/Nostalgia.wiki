@@ -10,7 +10,7 @@
 
 ![](https://user-images.githubusercontent.com/112358568/221451861-f792774d-1633-4b0e-bb9f-e9be12df4722.png)
 
-![](https://user-images.githubusercontent.com/112358568/221451880-b1f6135d-d6d6-4920-9fe6-a6e522be1b98.png)
+![](https://i.gyazo.com/a13c71451a416b9da8be90cec26d4ccd.png)
 
 3.) Go to this link in the [#preset-share channel of the TES Reloaded discord](https://discord.com/channels/344843935123898369/1030630380455350272/1076152796514107493) and download the A Raven of Many Hats preset.
 
