@@ -1,8 +1,26 @@
-New Vegas Reloaded Installation
-This step is optional and not required to play, but I seriously recommend using it, as it hugely changes the way the game looks.
+1.) Create a mod inside of the Modpack Resources separator called “[No Delete] NVR” by right clicking the separator, then navigating to All Mods>Create Empty Mod Inside
 
-Create a mod inside of the Modpack Resources separator called "NVR" by right clicking the seperator, going to all mods> and then clicking create mod inside. 
+![](https://user-images.githubusercontent.com/112358568/221451734-48fd9833-c2c6-453e-99b5-c3e49d9f11de.png)
 
-To install NVR, begin by going to the TES Reloaded Discord server and go to the [#nightly-builds](https://discord.com/invite/QgN6mR6eTK) channel to find the NewVegasReloaded.zip file. Once downloaded, extract all of the files located in the archive folder to the NVR mod you created under the Modpack Resources separator by right clicking it and opening in explorer.
+![](https://user-images.githubusercontent.com/112358568/221451815-a9d8f7a8-0804-428b-853b-e779ecfa9b11.png)
 
-Then you're going to go to [#preset-share] and get the preset from A Raven of Many Hats and extract it to the same place as you did NVR, overwriting the file in there already.
+2.) To install NVR, begin by going to the [TES Reloaded Discord Server](https://discord.com/invite/QgN6mR6eTK). Go to the #nightly-builds channel to find the latest NewVegasReloaded.zip file. Once downloaded, extract all of the files located in the archive folder to the NVR mod you created under the Modpack Resources separator by right clicking it and opening in explorer.
+
+![](https://user-images.githubusercontent.com/112358568/221451782-85799b6d-ce2e-434b-bd31-c5595b76784d.png)
+
+![](https://user-images.githubusercontent.com/112358568/221451861-f792774d-1633-4b0e-bb9f-e9be12df4722.png)
+
+![](https://user-images.githubusercontent.com/112358568/221451880-b1f6135d-d6d6-4920-9fe6-a6e522be1b98.png)
+
+3.) Go to this link in the [#preset-share channel of the TES Reloaded discord](https://discord.com/channels/344843935123898369/1030630380455350272/1076152796514107493) and download the A Raven of Many Hats preset.
+
+![](https://user-images.githubusercontent.com/112358568/221452574-b30ff826-22f6-4ffa-8ec7-680d8da4e448.png)
+
+4.) Take this file (NewVegasRoladed.dll.config) and in your NVR mod, overwrite the same file. This should be located in NVR>NVSE>Plugins
+
+![](https://user-images.githubusercontent.com/112358568/221451913-2b243055-9e88-432a-a5ac-8b2bb8d5bfe8.png)
+
+5.) Enable the mod in MO2 & Launch the game. Should work from here!
+
+
+Notice: If you try to use an older preset on a newer version of NVR, you will experience crashes and break your NVR. Please be aware of the presets you decide to use and what version of NVR you are on (As of the posting of this guide, both the listed presets should work with the current version of NVR)
