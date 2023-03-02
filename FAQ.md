@@ -61,7 +61,8 @@ integrated to the wiki yet. Please look through our help channels in addition to
 4.) If after your searches you still cannot find your issue, make a help post on our discord and we will get to it as soon as possible!
 
 **Help Guidelines**
-**This list does not include all guidelines. Staff may choose to ignore questions if it does not adhere to the below/under their own discretion.**
+
+_**This list does not include all guidelines. Staff may choose to ignore questions if it does not adhere to the below/under their own discretion.**_
 
 1.) Do NOT private message or @ staff without their permission
 
