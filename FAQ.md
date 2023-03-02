@@ -38,22 +38,33 @@ Lonesome Road: Extends across the western section of the map centered around the
 **General Questions to Ask Yourself Before Seeking Help**
 
 1.) Have you looked at the installation guide?
+
 2.) What Platform Is Your New Vegas Downloaded On? (If on Steam is it a Global, Non-English or PCR Copy?)
+
 3.) Which directories are your New Vegas & Modlist Downloaded To?
+
 4.) Have you installed the Visual C++ Runtime Libraries?
+
 5.) Have you tried verifying your Fallout New Vegas installation, then tried the download process again?
+
 6.) Do you have an antivirus installed and functioning?
 
 **How do I Get Help?**
 
 1.) Make sure to look at the installation guide and follow in order.
-2.) The next step would be to check our [FAQ](https://themrnewvegas.github.io/01Support/FAQ/)
-3.) If your issue is not in the FAQ or Installation Guide, take the time to look around the Wiki 
-4.) If your question is unanswered in our documentation, join our [Discord](https://discord.gg/43EhRjU). Some fixes that we have included there are not integrated to the wiki yet. Please look through our help channels in addition to looking through pins, announcements, and using the search function
-5.) If after your searches you still cannot find your issue, make a help post on our discord and we will get to it as soon as possible!
 
-Help Guidelines
-This list does not include all guidelines. Staff may choose to ignore questions if it does not adhere to the below/under their own discretion.
+2.) If your issue is not in the FAQ or Installation Guide, take the time to look around the Wiki 
+
+3.) If your question is unanswered in our documentation, join our [Discord](https://discord.gg/43EhRjU). Some fixes that we have included there are not 
+integrated to the wiki yet. Please look through our help channels in addition to looking through pins, announcements, and using the search function
+
+4.) If after your searches you still cannot find your issue, make a help post on our discord and we will get to it as soon as possible!
+
+**Help Guidelines**
+**This list does not include all guidelines. Staff may choose to ignore questions if it does not adhere to the below/under their own discretion.**
+
 1.) Do NOT private message or @ staff without their permission
+
 2.) If your save is from an incompatible revision/a not up to date revision, support is voided.
+
 3.) Modifying The Modpack = We Can’t Help You
