@@ -6,7 +6,17 @@
 
 * Since your directories may not match mine, you may need to set them up yourself. Go to Edit and make sure the NVSE directory is in the Stock Game folder pointing to the nvse_loader.exe
 
-* Go to the right side of MO2 go to plugins, the click sort
+* Go to your Nostalgia Folder
+
+* Go to Nostalgia/PRECONFIGURED SAVE
+
+* Copy the two save files found there
+
+* Go back to the main directory, then to the profiles folder
+
+* Go into Nostalgia/saves and paste the files inside
+
+* After doing this your game should run smoothly! Run NVSE through MO2. You will likely receive a popup asking you would like to clear a read only flag. Make sure you choose “Clear Read Only Flag”.
 
 * When ready launch the game using NVSE
 
