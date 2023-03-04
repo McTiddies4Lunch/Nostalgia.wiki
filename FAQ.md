@@ -27,8 +27,11 @@ This usually happens when the game is moved to another folder than Wabbajack was
 **How do I start the DLC’s?**
 
 Dead Money: Extends across the eastern section of the map centered around the Abandoned BOS Bunker. You should reach the signal as you travel the highway north of Novac.
+
 Honest Hearts: Extends across the northern section of the map centered around the Northern Passage. You should reach the signal as you approach the Crimson Caravan Company from the south by Freeside's East Gate.
+
 Old World Blues: Extends across most of the southern section of the map centered around the Mojave Drive In. You should reach the signal as you enter the Ivanpah Dry Lake region from the north
+
 Lonesome Road: Extends across the western section of the map centered around the Canyon Wreckage. you should reach it just before entering Primm while travelling south from Goodsprings. It uses Morse code audio files left over from Fallout 3 to match this DLC's original popup description of an encoded signal.
 
 **General Questions to Ask Yourself Before Seeking Help**
