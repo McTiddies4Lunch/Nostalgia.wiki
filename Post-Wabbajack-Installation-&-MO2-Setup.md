@@ -14,7 +14,7 @@
 
 * Go back to the main directory, then to the profiles folder
 
-* Go into Nostalgia/saves and paste the files inside
+* Go into Nostalgia/saves (if it isn't there then make a saves folder) and paste the files inside
 
 * After doing this your game should run smoothly! Run NVSE through MO2. You will likely receive a popup asking you would like to clear a read only flag. Make sure you choose “Clear Read Only Flag”.
 
