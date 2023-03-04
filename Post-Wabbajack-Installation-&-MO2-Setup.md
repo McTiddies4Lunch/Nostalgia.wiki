@@ -18,7 +18,7 @@
 
 * After doing this your game should run smoothly! Run NVSE through MO2. You will likely receive a popup asking you would like to clear a read only flag. Make sure you choose “Clear Read Only Flag”.
 
-* When ready launch the game using NVSE
+* When ready launch the game with the New Vegas option in the drop down.
 
 Congratulations! Your game should be up and running smoothly. If you are having any issues, please re-read the guide before coming to the Discord for help. There's a help channel set up for questions and problems. Please also check the sidebar for Gameplay Guides and more information.
 
