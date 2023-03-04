@@ -24,10 +24,6 @@ Launch Wabbajack & Retry Installation
 Why does Wabbajack say it cannot find my Fallout New Vegas install?
 This usually happens when the game is moved to another folder than Wabbajack was originally ran with. Go to C:\Users\YOURUSERNAME\AppData\Local and delete the Wabbajack folder. This will clear the settings and regenerate the next time Wabbajack is ran.
 
-**Where are the Sunset Sarsaparilla bottles during the tutorial? They aren’t behind the building like usual.**
-
-Look to your left. You won’t be shooting at the building anymore
-
 **How do I start the DLC’s?**
 
 Dead Money: Extends across the eastern section of the map centered around the Abandoned BOS Bunker. You should reach the signal as you travel the highway north of Novac.
