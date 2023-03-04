@@ -13,7 +13,7 @@ Hit M after pausing the game.
 
 **Why is my Wabbajack Not Working/My DL Failing?**
 
-Try logging out of and back into your Nexus account in Wabbajack, then proceed with the download. If this doesn’t work try the following. If the below doesnt work send us your Wabbajack log in the [#ttw](https://manage.wix.com/dashboard/00ac4706-2bec-47b7-a980-504cceec8f82/blog/posts/search/.hash.ttw?referralInfo=sidebar)-help discord channel
+Try logging out of and back into your Nexus account in Wabbajack, then proceed with the download. If this doesn’t work try the following. If the below doesnt work send us your Wabbajack log in the #fnv-help discord channel
 Close Wabbajack
 Open your Steam Library tab
 Right click the game title that you are modding
