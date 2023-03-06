@@ -24,4 +24,4 @@
 
 ![](https://i.gyazo.com/92973143752bc7ceadefa4e42f0ee0c9.jpg)
 
-Notice: If you try to use an older preset on a newer version of NVR, you will experience crashes and break your NVR. Please be aware of the presets you decide to use and what version of NVR you are on (As of the posting of this guide, both the listed presets should work with the current version of NVR)
+Notice: If you try to use an older preset on a newer version of NVR, you will experience crashes and break your NVR. Please be aware of the presets you decide to use and what version of NVR you are on (As of the posting of this guide, the listed preset should work with the current version of NVR)
