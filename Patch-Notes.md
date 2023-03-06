@@ -1,6 +1,7 @@
 Releases (Newest to Oldest)
 Visit our [Trello](https://www.capitalpunishmentmod.com/01Support/Trello/) for more In Depth Development Logs
-Release 0.07
+
+### **Release 0.07**
 Save safe for previous versions
 
 Added
