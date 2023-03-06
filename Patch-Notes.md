@@ -17,5 +17,5 @@ Pip-Boy Classic Scan Lines Texture
 ### **Updated**
 
 
-**Removed**
+### **Removed**
 
