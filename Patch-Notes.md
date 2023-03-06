@@ -4,17 +4,18 @@ Visit our [Trello](https://www.capitalpunishmentmod.com/01Support/Trello/) for m
 ## **Release 0.07**
 Save safe for previous versions
 
-Added
+**Added**
 
 Lively Joe and Friends
 Consistent Pip-Boy Icons Pip-Boy 2500A Patch
 
-Fixed
+**Fixed**
+
 Pip-Boy Classic Scan Lines Texture
 (Terminals are now easier to read)
 
-Updated
+**Updated**
 
 
-Removed
+**Removed**
 
