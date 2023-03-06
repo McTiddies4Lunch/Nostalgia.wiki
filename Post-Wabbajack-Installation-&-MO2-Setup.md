@@ -6,6 +6,10 @@
 
 * Since your directories may not match mine, you may need to set them up yourself. Go to Edit and make sure the NVSE directory is in the Stock Game folder pointing to the nvse_loader.exe
 
+* Run the launcher to generate ini's
+
+* Close launcher
+
 * Go to your Nostalgia Folder
 
 * Go to Nostalgia/PRECONFIGURED SAVE
