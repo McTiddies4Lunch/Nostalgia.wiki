@@ -12,9 +12,9 @@
 
 ![](https://i.gyazo.com/a13c71451a416b9da8be90cec26d4ccd.png)
 
-3.) Go to this link in the [#preset-share channel of the TES Reloaded discord](https://discord.com/channels/344843935123898369/1030630380455350272/1077380480283983973) and download the A Raven of Many Hats preset.
+3.) Go to this link in the [#preset-share channel of the TES Reloaded discord](https://discord.com/channels/344843935123898369/1030630380455350272/1077380480283983973) and download sean_macvay55's preset.
 
-![](https://user-images.githubusercontent.com/112358568/221452574-b30ff826-22f6-4ffa-8ec7-680d8da4e448.png)
+![](https://i.gyazo.com/f5c779e4de9c1cf16e2b8db15e7495a4.png)
 
 4.) Take this file (NewVegasRoladed.dll.config) and in your NVR mod, overwrite the same file. This should be located in NVR>NVSE>Plugins
 
