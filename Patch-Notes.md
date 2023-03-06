@@ -6,13 +6,13 @@ _**Save safe for previous versions**_
 
 ### **Added**
 
-Lively Joe and Friends
+* Lively Joe and Friends
 
-Consistent Pip-Boy Icons Pip-Boy 2500A Patch
+* Consistent Pip-Boy Icons Pip-Boy 2500A Patch
 
 ### **Fixed**
 
-Pip-Boy Classic Scan Lines Texture
+* Pip-Boy Classic Scan Lines Texture
 (Terminals are now easier to read)
 
 ### **Updated**
